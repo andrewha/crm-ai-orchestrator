@@ -23,7 +23,7 @@ from evaluation import simulate_and_evaluate_ab
 from tools import launch_ab_campaign, query_uplift_segment, simulate_campaign_economics
 
 # Для облачного использования OpenAI API
-client = OpenAI()
+# client = OpenAI()
 
 # Для локальной отладки используем Ollama API, который эмулирует OpenAI API.
 client = OpenAI(
