@@ -24,17 +24,17 @@
 
 ```mermaid
 flowchart TD
-    Goal([Цель маркетолога]) --> Agent[LLM Agent Harness]
-    Agent -->|1. query_uplift_segment| ML[(DWH + LightGBM S-Learner)]
+    Goal(["Цель маркетолога"]) --> Agent["LLM Agent Harness"]
+    Agent -->|1. query_uplift_segment| ML["(DWH + LightGBM S-Learner)"]
     ML -->|Сегмент с высоким uplift| Agent
-    Agent -->|2. simulate_campaign_economics| Econ[Расчёт маржи и COGS]
+    Agent -->|2. simulate_campaign_economics| Econ["Расчёт маржи и COGS"]
     Econ -->|Прогноз инкрементальной прибыли| Agent
-    Agent -->|3. launch_ab_campaign| Guard{Guardrail: Маржа >= Порога?}
+    Agent -->|3. launch_ab_campaign| Guard{"Guardrail: Маржа >= Порога?"}
     Guard -->|Нет: Ошибка и пересчёт| Agent
-    Guard -->|Да: SHA-256 A/B Split| CRM[(Запуск кампании в CRM)]
-    CRM -->|4. evaluate_ab_campaign| Stats[Welch's t-test по AMPU]
+    Guard -->|Да: SHA-256 A/B Split| CRM["(Запуск кампании в CRM)"]
+    CRM -->|4. evaluate_ab_campaign| Stats["Welch's t-test по AMPU"]
     Stats -->|p-value, 95% CI, рекомендация| Agent
-    Agent --> Report([Итоговый отчёт и корректировки])
+    Agent --> Report("[Итоговый отчёт и корректировки]")
 ```
 ---
 
