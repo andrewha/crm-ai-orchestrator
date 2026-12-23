@@ -79,3 +79,7 @@ python agent.py
 ```
 
 </details>
+
+## Disclaimer
+
+Код и документация разработаны с применением модели генеративного ИИ Gemini (Google).

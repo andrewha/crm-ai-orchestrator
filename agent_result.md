@@ -8,7 +8,7 @@ marp: true
 theme: default
 paginate: true
 header: "Прототип (PoC) автономного ИИ-агента для оркестрации персонализированных CRM-кампаний в ювелирном ритейле"
-footer: "Батыров А.Р., andrey_batyrov@hotmail.com, 23.12.2026"
+footer: "(C) Андрей Батыров, andrey_batyrov@hotmail.com, 23.12.2026"
 ---
 
 <style>
